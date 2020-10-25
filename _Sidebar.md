@@ -1,1 +1,1 @@
-Articles and How Tos
+Check out the pages above for various articles, how-tos, and thinkpieces centered around software development, functional programming and trying our best.
