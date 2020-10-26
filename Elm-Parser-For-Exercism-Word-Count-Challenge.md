@@ -4,7 +4,8 @@ October 24th 2020
 
 Kirk Shillingford
 
-**Tl;dr** I'm writing up how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io because there's not many resources on parsing in Elm at the moment and I'd rather not having other people spend all the time that I did. Jump to [here](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#implementation) to see the breakdown of how I did it.
+**Tl;dr** 
+This is a short write up on how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io. It took me a lot more time than I anticipated because there's not many resources on parsing in Elm at the moment so I'm hoping this article can add to the available resources for others. To skip directly to the implementation, click [here](Exercism-Word-Count-Challenge#implementation) to see the breakdown of how I did it.
 
 ## Table of Contents
 - [Introduction](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#intro)
@@ -25,7 +26,7 @@ My initial and immediate thought was to use [regular expressions](https://en.wik
 
 What kind of library tells you to go use another library?
 
-The answer is an Elm library. Seriously, if you knew the history of the language it's not a large surprise. The Elm community is very intent on two things; **trying to get things right**, and **being practical.** Sometimes that means you have to provide a solution while acknowledging that it's not the best solution. The author (Elm's creator, Evan Czaplecki) goes on to explain why he thinks elm-regex shouldn't be your first choice for most things and it was certainly an interesting argument. It's definitely worth a read in the [original doc](https://package.elm-lang.org/packages/elm/regex/latest/) but a crude summary would be:
+Well, the Elm community is very intent on two things; **trying to get things right**, but also **being practical.** And sometimes that means you have to provide a solution while acknowledging that it's not the best solution. The author goes on to explain why he thinks elm-regex shouldn't be your first choice for most things and it was certainly an interesting argument. It's definitely worth a read in the [original doc](https://package.elm-lang.org/packages/elm/regex/latest/) but a crude summary would be:
 - In general, regex is difficult to understand, maintain, and test
 - The relative ease of use of regex means it is frequently used for applications it was never designed to handle.
 - He'd rather the elm ecosystem evolve to have specific parser libraries for handling common validation like passwords, forms, etc.
