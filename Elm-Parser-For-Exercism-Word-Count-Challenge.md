@@ -1,9 +1,10 @@
 # Solving exercism.io's Word Count problem using Elm-Parser
 
 October 24th 2020
+
 Kirk Shillingford
 
-tl;dr I'm writing up how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io because there's not many resources on parsing in Elm at the moment and I'd rather not having other people spend all the time that I did.
+**Tl;dr** I'm writing up how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io because there's not many resources on parsing in Elm at the moment and I'd rather not having other people spend all the time that I did.
 
 ## Intro
 So this weekend I tried the Word-Count problem on [exercism](https://exercism.io/) as part of a weekly challenge I'm doing with some friends. We've just started, but it's been fun so far as a chance to sharpen my [Elm](https://elm-lang.org/) skills, but also to introduce others to the language. I highly recommend it.
@@ -342,6 +343,10 @@ So let's recap what just happened.
 and hopefully, we learned a little bit about the methodology of parsing in Elm.
 
 I won't presume to think this is the perfect article. But perfect is the enemy of the good.
+
+### Resources
+- Here's a [gist](https://gist.github.com/tkshill/5adf16078ee255d25d92f13adf770ac0) of the full solution, and the corresponding tests
+- Here's a link to an [online Elm editor](https://ellie-app.com/bmvdkhBGR9da1) where I've made a very **very** crude interface for trying out some of the test samples.
 
 If you can think of anything I could do to improve this article, please reach out to me at tkshillinz@icloud.com. I'm also in the `Elm` and `F#` slack grounds as @Kirk Shillingford
 
