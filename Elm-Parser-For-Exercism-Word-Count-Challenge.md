@@ -5,7 +5,7 @@ October 24th 2020
 Kirk Shillingford
 
 **Tl;dr** 
-This is a short write up on how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io. It took me a lot more time than I anticipated because there's not many resources on parsing in Elm at the moment so I'm hoping this article can add to the available resources for others. To skip directly to the implementation, click [here](Exercism-Word-Count-Challenge#implementation) to see the breakdown of how I did it. To see the full code and tests, click [here](https://gist.github.com/tkshill/5adf16078ee255d25d92f13adf770ac0)
+This is a short write up on how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io. It took me a lot more time than I anticipated because there's not many resources on parsing in Elm at the moment so I'm hoping this article can add to the available resources for others. To skip directly to the implementation, click [here](Exercism-Word-Count-Challenge#implementation) to see the breakdown of how I did it. To see the full code and tests, click [here](https://gist.github.com/tkshill/5adf16078ee255d25d92f13adf770ac0).
 
 ## Table of Contents
 - [Introduction](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#intro)
