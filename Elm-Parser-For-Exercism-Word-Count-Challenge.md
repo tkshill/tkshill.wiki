@@ -103,7 +103,7 @@ So like, how do we do that?
 
 ### Defining our tokens
 
-```
+```elm
 type alias Contraction =
     Maybe String
 
@@ -117,7 +117,7 @@ First, let's use the type system to define the type of tokens we want to returns
 
 ### Creating a parser for Numeric valid words
 
-```
+```elm
 isIgnorable : Char -> Bool
 isIgnorable =
     not << Char.isAlphaNum
@@ -156,7 +156,7 @@ That was a lot! But essentially now we have a Parser than can handle numeric val
 
 ### Creating a Parser for Alphabetic Valid Words
 
-```
+```elm
 apostrophe : Char
 apostrophe =
     Char.fromCode 39
@@ -206,7 +206,7 @@ To be honest, I feel like it's hard to explain these concepts if you're not star
 
 Before we tie the knot on our Parsers, lets jump over for a second to talk about converting a List of Valid Words to Dictionary of String keys and Integers
 
-```
+```elm
 validWordToString : ValidWord -> String
 validWordToString vw =
     case vw of
@@ -241,7 +241,7 @@ These two functions will be combined with the last few functions we have to put 
 
 ### Putting it all together with loops
 
-```
+```elm
 validWordHelper : List ValidWord -> Parser (Step (List ValidWord) (Dict String Int))
 validWordHelper revValidWords =
     let
@@ -282,7 +282,7 @@ What can help is if you notice that the `loop` function references another Parse
 
 Step is adefined by:
 
-```
+```elm
 type Step state a
     = Loop state
     | Done a
@@ -301,7 +301,7 @@ If this is still confusing to you, that's okay. It's defintely not the most intu
 
 Last but not least we define the actual function that defines our API `wordCount`.
 
-```
+```elm
 wordCount : String -> Dict String Int
 wordCount sentence =
     case Parser.run validWord sentence of
@@ -320,7 +320,7 @@ Up until now we've just been constructing Parsers.
 Here we see the another infamous functional programming type, the [Result](https://package.elm-lang.org/packages/elm/core/latest/Result#Result) type!
 
 `Result` has the signature
-```
+```elm
 type Result error value
     = Ok value
     | Err error
