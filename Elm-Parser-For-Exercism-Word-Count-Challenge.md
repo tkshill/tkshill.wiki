@@ -4,7 +4,13 @@ October 24th 2020
 
 Kirk Shillingford
 
-**Tl;dr** I'm writing up how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io because there's not many resources on parsing in Elm at the moment and I'd rather not having other people spend all the time that I did.
+**Tl;dr** I'm writing up how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io because there's not many resources on parsing in Elm at the moment and I'd rather not having other people spend all the time that I did. Jump to [here](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#implementation) to see the breakdown of how I did it.
+
+## Table of Contents
+- [Introduction](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#intro)
+- [Methodology](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#methodology)
+- [Implementation](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#implementation)
+- [Conclusion](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#conclusion)
 
 ## Intro
 So this weekend I tried the Word-Count problem on [exercism](https://exercism.io/) as part of a weekly challenge I'm doing with some friends. We've just started, but it's been fun so far as a chance to sharpen my [Elm](https://elm-lang.org/) skills, but also to introduce others to the language. I highly recommend it.
@@ -47,7 +53,7 @@ So considering all this I thought, why not give elm-parser a try. Surely it can'
 The rest of this article will be an attempt to explain my methodology had I known what I was doing from the start, because if I tried to take you through my actual path, this would become 50 pages long.
 
 
-## Instructions for Word-Count challenge on exercism.io
+### Instructions for Word-Count challenge on exercism.io
 
 Let's examine the actual program requirements.
 
@@ -331,26 +337,24 @@ In the can of the `run` function, it's associated error type is a `List DeadEnd`
 
 All this to say, when we run our parser in `wordCount` we have to handle both cases of `Result`, the case where it succeeds (in which case we return the successfully parsed Dictionary), and the case where it fails (we chose to ignore the error type and just return an empty Dictionary)
 
-## Conclusion and Final Thoughs
+## Conclusion
 
-So let's recap what just happened.
+### Recap
 - We needed to create a function that accepted a string and converted it to a dictionary of key words and the number of times they occur
 - valid words could be either a sequence of numbers, letters, or letters with an apostrophe embedded in them - We created a "token" type `ValidWords` to represent the two ways of producing a valid word
 - We defined a parser for each case of `ValidWord`, designed to chomp if from a string of text
 - We define a loop that would keep trying to chomp a `ValidWord` from our string of text
 - We defined some helper functions to convery between or major types, `ValidWord`, `String`, `List`, and `Dict`
 
-and hopefully, we learned a little bit about the methodology of parsing in Elm.
+### Final Thoughts
 
-I won't presume to think this is the perfect article. But perfect is the enemy of the good.
+I spent way too much time on this project but I really enjoyed it. Parsing is a foundational technique of software development and the elm-parser library is actually extremely robust. I could spend a lot of time tweaking this solution for better performance, or more strict enforcement of the type rules, but I think I can leave it in this space for now. I won't presume to think this is the perfect article. But perfect is the enemy of the good.
 
 ### Additional Resources
 - Here's a [gist](https://gist.github.com/tkshill/5adf16078ee255d25d92f13adf770ac0) of the full solution, and the corresponding tests
 - Here's a link to an [online Elm editor](https://ellie-app.com/bmvdkhBGR9da1) where I've made a very **very** crude interface for trying out some of the test samples.
 
 
-If you can think of anything I could do to improve this article, please reach out to me at tkshillinz@icloud.com. I'm also in the `Elm` and `F#` slack grounds as @Kirk Shillingford
+If you can think of anything I could do to improve this article, please reach out to me at tkshillinz@icloud.com. I'm also in the `Elm` and `F#` slack groups as @Kirk Shillingford
 
-
-
-Thank you for your time.
+Thank you for your time. 🙏🏾
