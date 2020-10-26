@@ -344,9 +344,10 @@ and hopefully, we learned a little bit about the methodology of parsing in Elm.
 
 I won't presume to think this is the perfect article. But perfect is the enemy of the good.
 
-### Resources
+### Additional Resources
 - Here's a [gist](https://gist.github.com/tkshill/5adf16078ee255d25d92f13adf770ac0) of the full solution, and the corresponding tests
 - Here's a link to an [online Elm editor](https://ellie-app.com/bmvdkhBGR9da1) where I've made a very **very** crude interface for trying out some of the test samples.
+
 
 If you can think of anything I could do to improve this article, please reach out to me at tkshillinz@icloud.com. I'm also in the `Elm` and `F#` slack grounds as @Kirk Shillingford
 
