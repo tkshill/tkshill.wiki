@@ -5,7 +5,7 @@ October 24th 2020
 Kirk Shillingford
 
 **Tl;dr** 
-This is a short write up on how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io. It took me a lot more time than I anticipated because there's not many resources on parsing in Elm at the moment so I'm hoping this article can add to the available resources for others. To skip directly to the implementation, click [here](Exercism-Word-Count-Challenge#implementation) to see the breakdown of how I did it.
+This is a short write up on how I used the [elm-parser library](https://package.elm-lang.org/packages/elm/parser/latest/) to solve a coding challenge on exercism.io. It took me a lot more time than I anticipated because there's not many resources on parsing in Elm at the moment so I'm hoping this article can add to the available resources for others. To skip directly to the implementation, click [here](Exercism-Word-Count-Challenge#implementation) to see the breakdown of how I did it. To see the full code and tests, click [here](https://gist.github.com/tkshill/5adf16078ee255d25d92f13adf770ac0)
 
 ## Table of Contents
 - [Introduction](https://github.com/tkshill/tkshill/wiki/Elm-Parser-For-Exercism-Word-Count-Challenge#intro)
@@ -344,8 +344,8 @@ All this to say, when we run our parser in `wordCount` we have to handle both ca
 - We needed to create a function that accepted a string and converted it to a dictionary of key words and the number of times they occur
 - valid words could be either a sequence of numbers, letters, or letters with an apostrophe embedded in them - We created a "token" type `ValidWords` to represent the two ways of producing a valid word
 - We defined a parser for each case of `ValidWord`, designed to chomp if from a string of text
-- We define a loop that would keep trying to chomp a `ValidWord` from our string of text
-- We defined some helper functions to convery between or major types, `ValidWord`, `String`, `List`, and `Dict`
+- We defined a loop that would keep trying to chomp a `ValidWord` from our string of text
+- We defined some helper functions to convert between or major types, `ValidWord`, `String`, `List`, and `Dict`
 
 ### Final Thoughts
 
